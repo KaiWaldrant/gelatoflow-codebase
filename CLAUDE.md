@@ -6,7 +6,7 @@ A TypeScript web app for balancing gelato and ice cream recipes (sugars, fat, so
 
 ### Issue tracker
 
-GitHub Issues on `KaiWaldrant/gelatoflow`, via `gh`. See `docs/agents/issue-tracker.md`.
+GitHub Issues on `KaiWaldrant/gelatoflow-codebase`, via `gh`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

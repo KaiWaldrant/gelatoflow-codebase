@@ -20,7 +20,7 @@ File issues only into the user's own repo. Never file into `mattpocock/skills` (
 
 ## This repo
 
-- Repo: `KaiWaldrant/gelatoflow` (public).
+- Repo: `KaiWaldrant/gelatoflow-codebase` (public).
 - `gh` uses the owner's normal login.
 - **Public repo, privacy:** issues, PRs and comments must not contain personal data (names, emails, addresses). Recipes in issues are fine.
 
